@@ -1,2 +1,2 @@
 ## api
-- https://rz-oao.github.io/api/index.html/
+- https://rz-oao.github.io/api/system/
