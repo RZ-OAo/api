@@ -1,4 +1,4 @@
-## 人工智慧應用實務\
+## 人工智慧應用實務
 *由於prompt含API Key，因此僅展示html檔
 - 投稿期刊智慧性評估
 - 串接OpenAI API、OpenAlex  API
